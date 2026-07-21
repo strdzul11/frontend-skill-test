@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Influenzailla - Bespoke design and marketing services. We help businesses influence their audience through innovative digital branding, website design, and marketing." />
+  <meta property="og:title"
+    content="Satrio Dzulfahmi Yulianto | Influenzailla - Bespoke Design and Marketing Services" />
+  <meta property="og:description"
+    content="Boost your brand with our marketing expertise. Transform businesses and connect them with their audiences in meaningful ways." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/bg_hero.jpg" />
+  <title>Satrio Dzulfahmi Yulianto</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Unbounded:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="site-header" id="site-header" role="banner">
+    <nav class="navbar-wrapper" aria-label="Main navigation">
+      <div class="navbar-brand-area">
+        <a href="#" class="brand-logo" aria-label="Influenzailla Home">
+          <img src="images/ico_star_01.png" alt="" class="brand-icon-img" />
+          <span class="brand-name">Influenzailla</span>
+        </a>
+        <p class="brand-tagline">bespoke design and<br />marketing services</p>
+      </div>
+      <div class="navbar-links-area">
+        <div class="nav-row nav-row-top">
+          <a href="#about" class="nav-link-item" id="nav-about">ABOUT</a>
+          <a href="#services" class="nav-link-item" id="nav-services">SERVICES</a>
+          <a href="#cases" class="nav-link-item" id="nav-cases">CASES</a>
+          <a href="#team" class="nav-link-item" id="nav-team">TEAM</a>
+          <a href="#" class="nav-link-item nav-globe" aria-label="Language selector" id="nav-globe">
+            <img src="images/ico_globe2.png" alt="" class="nav-globe-icon" />
+          </a>
+        </div>
+        <div class="nav-row nav-row-bottom">
+          <a href="#boost" class="nav-link-item" id="nav-boost">BOOST PROGRAM</a>
+          <a href="#products" class="nav-link-item" id="nav-products">PRODUCTS</a>
+          <a href="#book" class="nav-link-item" id="nav-book">BOOK</a>
+          <a href="#blog" class="nav-link-item" id="nav-blog">BLOG</a>
+        </div>
+      </div>
+      <!-- MENU button (Figma style: text with border, replaces 3-line hamburger) -->
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu" aria-expanded="false"
+        aria-controls="mobile-menu">
+        <span class="hamburger-menu-text">MENU</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu — Full-screen overlay per Figma -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-header">
+        <a href="#" class="mobile-header-brand brand-logo" aria-label="Influenzailla Home">
+          <img src="images/ico_star_01.png" alt="" class="brand-icon-img" />
+          <span class="brand-name">Influenzailla</span>
+        </a>
+        <button class="mobile-close-btn" id="mobile-close-btn" aria-label="Close menu">Close</button>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobile navigation links">
+        <a href="#about" class="mobile-nav-item" id="mobile-nav-about">ABOUT</a>
+        <a href="#services" class="mobile-nav-item" id="mobile-nav-services">SERVICES</a>
+        <a href="#cases" class="mobile-nav-item" id="mobile-nav-cases">CASES</a>
+        <a href="#team" class="mobile-nav-item" id="mobile-nav-team">TEAM</a>
+        <a href="#boost" class="mobile-nav-item" id="mobile-nav-boost">BOOST PROGRAM</a>
+        <a href="#products" class="mobile-nav-item" id="mobile-nav-products">PRODUCTS</a>
+        <a href="#book" class="mobile-nav-item" id="mobile-nav-book">BOOK</a>
+        <a href="#blog" class="mobile-nav-item" id="mobile-nav-blog">BLOG</a>
+        <a href="#" class="mobile-nav-item mobile-nav-globe" aria-label="Language selector" id="mobile-nav-globe">
+          <img src="images/ico_globe.png" alt="" class="nav-globe-icon" />
+        </a>
+      </nav>
+    </div>
+  </div>
+  <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="hero-section" id="hero" aria-label="Hero section">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="images/bg_hero.jpg" alt="bg_hero.jpg" class="hero-bg-image" loading="eager" />
+        <div class="hero-bg-overlay"></div>
+      </div>
+      <div class="hero-description">
+        <div class="hero-icon" aria-hidden="true">
+          <img src="images/ico_star_03.png" alt="" class="star-icon" />
+        </div>
+        <p class="hero-desc-text">We believe in the power of digital media to transform businesses and connect them with
+          their audiences in meaningful ways.</p>
+      </div>
+      <div class="hero-content">
+        <div class="hero-year-badge">
+          <span class="year-number">2023</span>
+          <span class="year-label">hi there, let&apos;s<br />get started!</span>
+        </div>
+        <div class="hero-title-area">
+          <h1>
+            <div class="hero-title-row1">
+              <span class="hero-word-influence">Influence</span>
+              <div class="hero-word-your-wrapper">
+                <img src="images/img_wave.png" alt="" class="hero-wave-above-your" />
+                <span class="hero-word-your">your</span>
+              </div>
+            </div>
+            <div class="hero-title-row2">
+              <span class="hero-word-audience">audience</span>
+              <p class="hero-subtitle">boost your brand with our marketing expertise</p>
+            </div>
+          </h1>
+        </div>
+      </div>
+      <!-- Desktop: 4 section nav links in 1 row / Mobile: 2×2 grid with different labels -->
+      <nav class="hero-nav-links" aria-label="Page sections">
+        <a href="#about" class="hero-nav-link" id="hero-nav-about">
+          <span class="hero-nav-label-desktop">About <span class="text-pink">us</span></span>
+          <span class="hero-nav-label-mobile">digital branding</span>
+          <span class="hero-nav-underline" aria-hidden="true"></span>
+        </a>
+        <a href="#expertise" class="hero-nav-link" id="hero-nav-expertise">
+          <span class="hero-nav-label-desktop">Expert<span class="text-purple">ise</span></span>
+          <span class="hero-nav-label-mobile">influence marketing</span>
+          <span class="hero-nav-underline" aria-hidden="true"></span>
+        </a>
+        <a href="#get-started" class="hero-nav-link" id="hero-nav-get-started">
+          <span class="hero-nav-label-desktop">Get <span class="text-pink">started</span></span>
+          <span class="hero-nav-label-mobile">content creation</span>
+          <span class="hero-nav-underline" aria-hidden="true"></span>
+        </a>
+        <a href="#what-we-do" class="hero-nav-link" id="hero-nav-what-we-do">
+          <span class="hero-nav-label-desktop">What <span class="text-purple">we</span> do</span>
+          <span class="hero-nav-label-mobile">design/development</span>
+          <span class="hero-nav-underline" aria-hidden="true"></span>
+        </a>
+      </nav>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about" aria-label="About section">
+      <div class="about-container">
+        <div class="about-grid-layout">
+          <!-- Row 1: Top location & top paragraphs -->
+          <span class="section-location about-loc">London <span class="text-purple">2006</span></span>
+          <div class="about-top-paragraphs">
+            <p class="about-intro-text">Our creative design bureau is based in the heart of London and specialises in
+              digital branding, website design, and influence marketing.</p>
+            <p class="about-intro-text">We believe in the power of digital media to transform businesses and connect
+              them
+              with their audiences in meaningful ways.</p>
+          </div>
+
+          <!-- Row 2: Headline separator -->
+          <div class="about-title-wrapper">
+            <h2 class="about-title fade-in-up">
+              <span>We turn your digital</span><br />
+              <span class="about-word-dreams-wrapper"><img src="images/img_wave.png" alt=""
+                  class="about-wave-under-dreams" />dreams</span> into reality
+            </h2>
+          </div>
+
+          <!-- Row 3: Stars decor, bottom paragraphs & sphere card -->
+          <div class="about-stars-decor">
+            <img src="images/ico_union.png" alt="ico_union.png" class="stars-img" />
+          </div>
+          <div class="about-bottom-paragraphs">
+            <p class="about-body-text fade-in-up">Our team of experienced designers and marketing professionals work
+              closely with each client to understand their unique vision and develop tailored solutions that align with
+              their goals.</p>
+            <p class="about-body-text fade-in-up">From designing eye-catching logos and brand identities, to building
+              custom websites that engage and convert visitors, to crafting effective influencer marketing campaigns, we
+              are dedicated to helping our clients succeed in the digital space.</p>
+          </div>
+          <div class="about-sphere-card" aria-hidden="true">
+            <img src="images/img_sphere.png" alt="img_sphere.png" class="about-sphere" loading="lazy" />
+            <div class="about-sphere-label">
+              <span class="sphere-year">since</span>
+              <span class="sphere-number">2006</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / CARDS — wrapped in max-width: 1250px container -->
+    <section class="services-section" id="services" aria-label="Services section">
+      <div class="services-container">
+        <div class="services-grid">
+          <article class="service-card service-card--01 fade-in-up" aria-label="Brand Identity Service">
+            <div class="service-card-bg" aria-hidden="true"></div>
+            <div class="service-card-content">
+              <span class="service-number" aria-hidden="true">01</span>
+              <p class="service-desc">We create unique brand identities that resonate with your target audience and help
+                you stand out in a crowded marketplace.</p>
+            </div>
+          </article>
+          <article class="service-card service-card--02 fade-in-up" aria-label="Custom Websites Service">
+            <div class="service-card-bg" aria-hidden="true"></div>
+            <div class="service-card-content">
+              <span class="service-number" aria-hidden="true">02</span>
+              <p class="service-desc">We build custom websites that are visually stunning, easy to navigate, and
+                optimized
+                for search engines.</p>
+            </div>
+          </article>
+          <article class="service-card service-card--03 fade-in-up" aria-label="Influencer Marketing Service">
+            <div class="service-card-bg" aria-hidden="true"></div>
+            <div class="service-card-content">
+              <span class="service-number" aria-hidden="true">03</span>
+              <p class="service-desc">We develop influencer campaigns that elevate your brand awareness, build brand
+                credibility, and drive conversions.</p>
+            </div>
+          </article>
+          <article class="service-card service-card--04 fade-in-up" aria-label="Content Production Service">
+            <div class="service-card-bg" aria-hidden="true"></div>
+            <div class="service-card-content">
+              <span class="service-number" aria-hidden="true">04</span>
+              <p class="service-desc">We produce high-quality content that engages your audience, builds trust, and
+                reinforces your brand message.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OBJECTIVES + TABS -->
+    <section class="objectives-section" id="expertise" aria-label="Business objectives section">
+      <div class="objectives-container">
+        <div class="objectives-header fade-in-up">
+          <h2 class="objectives-title">Help our clients <span class="objectives-word-achive-wrapper"><img
+                src="images/img_wave.png" alt="" class="objectives-wave-above-achive" />achive</span><br />their
+            business objectives</h2>
+        </div>
+        <div class="objectives-grid-layout">
+          <div class="objectives-side fade-in-up">
+            <span class="section-location objectives-loc">London <span class="text-purple">2008</span></span>
+            <div class="objectives-star-decor">
+              <img src="images/ico_star_03.png" alt="ico_union.png" class="star-decor-img" />
+            </div>
+          </div>
+          <div class="objectives-main">
+            <div class="objectives-paragraphs fade-in-up">
+              <div class="objectives-p-col">
+                <p class="objectives-text">Influenzailla is a leading design and marketing agency that offers creative
+                  solutions to businesses of all sizes. Our team of experts specializes in creating unique and effective
+                  designs that help our clients stand out in a crowded market.</p>
+                <p class="objectives-text">Our mission is to help our clients achieve their business objectives through
+                  innovative and effective design solutions. We believe that great design is more than just aesthetics.
+                  It's
+                  about creating a seamless user experience that engages and delights your audience.</p>
+              </div>
+              <div class="objectives-p-col">
+                <p class="objectives-text">We take pride in our ability to understand the unique needs and goals of each
+                  of
+                  our clients, and to develop customized solutions that exceed their expectations. Our team of talented
+                  designers and marketers work closely with our clients to create a cohesive brand identity, effective
+                  marketing strategies, and user-friendly websites and applications.</p>
+                <p class="objectives-text">We offer a wide range of services, including branding, web design, social
+                  media
+                  marketing, graphic design, and more. Our goal is to help our clients achieve success by providing them
+                  with the tools and resources they need to grow their business.</p>
+              </div>
+            </div>
+            <!-- TABS -->
+            <div class="tab-section" id="what-we-do" aria-label="Services tabs">
+              <div class="tab-header" role="tablist" aria-label="Service categories">
+                <button class="tab-btn active" id="tab-branding" role="tab" aria-selected="true"
+                  aria-controls="panel-branding" data-tab="branding">Branding</button>
+                <button class="tab-btn" id="tab-design" role="tab" aria-selected="false" aria-controls="panel-design"
+                  data-tab="design">Design</button>
+                <button class="tab-btn" id="tab-marketing" role="tab" aria-selected="false"
+                  aria-controls="panel-marketing" data-tab="marketing">Marketing</button>
+              </div>
+              <div class="tab-panels">
+                <!-- Branding Tab: 1 sphere -->
+                <div class="tab-panel active" id="panel-branding" role="tabpanel" aria-labelledby="tab-branding">
+                  <div class="tab-panel-inner">
+                    <div class="tab-panel-left">
+                      <div class="tab-spheres tab-spheres--branding">
+                        <img src="images/img_sphere.png" alt="sphere" class="tab-sphere" loading="lazy" />
+                      </div>
+                      <p class="tab-panel-text">Our team of experts specializes in creating unique and effective designs
+                      </p>
+                    </div>
+                    <div class="tab-panel-right">
+                      <p class="tab-panel-text">We created marketing materials that were consistent with the new brand
+                        identity, such as business cards, brochures, and social media graphics.</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Design Tab: 2 spheres overlapping -->
+                <div class="tab-panel" id="panel-design" role="tabpanel" aria-labelledby="tab-design" hidden>
+                  <div class="tab-panel-inner">
+                    <div class="tab-panel-left">
+                      <div class="tab-spheres tab-spheres--design">
+                        <img src="images/img_sphere.png" alt="sphere" class="tab-sphere" loading="lazy" />
+                        <img src="images/img_sphere.png" alt="sphere" class="tab-sphere tab-sphere-overlap"
+                          loading="lazy" />
+                      </div>
+                      <p class="tab-panel-text">Innovative and effective design solutions for business of our clients
+                      </p>
+                    </div>
+                    <div class="tab-panel-right">
+                      <p class="tab-panel-text">We partnered with a technology startup to create a new website that
+                        would
+                        showcase their innovative product and attract investors.</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Marketing Tab: 3 spheres overlapping -->
+                <div class="tab-panel" id="panel-marketing" role="tabpanel" aria-labelledby="tab-marketing" hidden>
+                  <div class="tab-panel-inner">
+                    <div class="tab-panel-left">
+                      <div class="tab-spheres tab-spheres--marketing">
+                        <img src="images/img_sphere.png" alt="sphere" class="tab-sphere" loading="lazy" />
+                        <img src="images/img_sphere.png" alt="sphere" class="tab-sphere tab-sphere-overlap"
+                          loading="lazy" />
+                        <img src="images/img_sphere.png" alt="sphere" class="tab-sphere tab-sphere-overlap2"
+                          loading="lazy" />
+                      </div>
+                      <p class="tab-panel-text">Our team of experienced designers and marketing professionals work
+                        closely
+                      </p>
+                    </div>
+                    <div class="tab-panel-right">
+                      <p class="tab-panel-text">We provided the brand with a detailed social media strategy that
+                        outlined
+                        how they could continue to grow their following and engage with their audience in the future.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="specialization-text fade-in-up">
+              <p>We specialize in creating unique and innovative designs that not only capture the essence of your
+                business
+                but also help you achieve your goals. We believe that great design is about creating a seamless user
+                experience that engages and delights your audience, and we work hard to ensure that every design we
+                create
+                meets this high standard.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE SECTION — exact Figma specs: 1440px x 857px -->
+    <section class="expertise-section" id="get-started" aria-label="Expertise and experience section">
+      <!-- Top Hero Banner with bg_hero.jpg -->
+      <div class="expertise-top">
+        <div class="expertise-top-bg" aria-hidden="true">
+          <img src="images/bg_hero.jpg" alt="bg_hero.jpg" class="expertise-bg-img" loading="lazy" />
+          <div class="expertise-bg-overlay"></div>
+        </div>
+        <div class="expertise-top-container">
+          <div class="expertise-links" aria-label="Quick links">
+            <div class="expertise-links-left">
+              <span class="expertise-link-item">hi there, let&apos;s<br />get started!</span>
+            </div>
+            <div class="expertise-links-right">
+              <span class="expertise-link-item">hi there, let&apos;s<br />get started!</span>
+              <span class="expertise-link-item">hi there, let&apos;s<br />get started!</span>
+            </div>
+          </div>
+          <div class="expertise-main-grid fade-in-up">
+            <div class="expertise-title-col">
+              <h2 class="expertise-title gradient-text">Expertise <span class="expertise-word-and-wrapper"><img
+                    src="images/img_wave.png" alt="" class="expertise-wave-above-and" />and</span><br />experience</h2>
+            </div>
+            <div class="expertise-desc-col">
+              <p class="expertise-desc">We believe that building long-lasting relationships with our clients is key to
+                achieving success. We are passionate about what we do, and we are committed to delivering exceptional
+                results for every client we work with.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Dark Section -->
+      <div class="expertise-bottom">
+        <div class="expertise-bottom-container">
+          <div class="expertise-decorative" aria-hidden="true">
+            <img src="images/ico_union.png" alt="stars" class="stars-img" />
+          </div>
+          <div class="expertise-bottom-left fade-in-up">
+            <p class="expertise-bottom-text">Our team of talented designers and marketers works closely with each of our
+              clients, taking the time to understand their unique needs and goals, and developing customized solutions
+              that exceed their expectations.</p>
+            <p class="expertise-bottom-text">We take pride in our ability to create a cohesive brand identity,
+              effective marketing strategies, and user-friendly websites and applications that help our clients achieve
+              success.</p>
+          </div>
+          <div class="expertise-bottom-right fade-in-up">
+            <p class="expertise-bottom-text">So if you&apos;re a start-up looking to create a strong brand identity, or
+              an
+              established business looking to revamp your marketing strategy, we have the expertise and experience to
+              help
+              you succeed.</p>
+            <p class="expertise-bottom-text">Contact us today to learn more about our services and how we can help your
+              business grow. We look forward to hearing from you and starting this exciting journey together.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SLIDER -->
+    <section class="projects-section" id="cases" aria-label="Client projects section">
+      <div class="projects-container">
+        <h2 class="projects-title fade-in-up">Projects for <span class="projects-word-our-wrapper"><img
+              src="images/img_wave.png" alt="" class="projects-wave-above-our" />our</span><br />clients</h2>
+        <div class="projects-slider-wrapper">
+          <div class="projects-slider" id="projects-slider" aria-label="Client projects carousel">
+            <!-- Slide 1 -->
+            <div class="slide-group" role="group" aria-label="Slide 1 of 3">
+              <article class="project-card" aria-label="Food store identity project">
+                <div class="project-card-bg project-card-bg--1" aria-hidden="true"></div>
+                <div class="project-card-content">
+                  <span class="project-tag">branding</span>
+                  <h3 class="project-title">Food store identity</h3>
+                  <p class="project-desc">We worked with a local health food store to create a new brand identity that
+                    was both modern and eco-friendly.</p>
+                </div>
+              </article>
+              <article class="project-card" aria-label="Technology startup site project">
+                <div class="project-card-bg project-card-bg--2" aria-hidden="true"></div>
+                <div class="project-card-content">
+                  <span class="project-tag">web design</span>
+                  <h3 class="project-title">Technology startup site</h3>
+                  <p class="project-desc">We partnered with a technology startup to create a new website that would
+                    showcase their innovative product and attract investors.</p>
+                </div>
+              </article>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide-group" role="group" aria-label="Slide 2 of 3">
+              <article class="project-card" aria-label="Fashion instagram marketing project">
+                <div class="project-card-bg project-card-bg--3" aria-hidden="true"></div>
+                <div class="project-card-content">
+                  <span class="project-tag">marketing</span>
+                  <h3 class="project-title">Fashion instagram marketing</h3>
+                  <p class="project-desc">Our team helped a new fashion brand grow their Instagram following by over
+                    200% in just three months.</p>
+                </div>
+              </article>
+              <article class="project-card" aria-label="Mobile and desktop services project">
+                <div class="project-card-bg project-card-bg--4" aria-hidden="true"></div>
+                <div class="project-card-content">
+                  <span class="project-tag">development</span>
+                  <h3 class="project-title">Mobile and desktop services</h3>
+                  <p class="project-desc">Developing modern websites that are optimized for both desktop and mobile
+                    devices.</p>
+                </div>
+              </article>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide-group" role="group" aria-label="Slide 3 of 3">
+              <article class="project-card" aria-label="Eco packaging design project">
+                <div class="project-card-bg project-card-bg--5" aria-hidden="true"></div>
+                <div class="project-card-content">
+                  <span class="project-tag">branding</span>
+                  <h3 class="project-title">Eco packaging design</h3>
+                  <p class="project-desc">We created marketing materials that were consistent with the new brand
+                    identity, such as business cards, brochures, and social media graphics.</p>
+                </div>
+              </article>
+              <article class="project-card" aria-label="Social media graphics project">
+                <div class="project-card-bg project-card-bg--6" aria-hidden="true"></div>
+                <div class="project-card-content">
+                  <span class="project-tag">marketing</span>
+                  <h3 class="project-title">Social media graphics</h3>
+                  <p class="project-desc">We provided the brand with a detailed social media strategy that outlined how
+                    they could continue to grow their following and engage with their audience in the future.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="slider-controls" aria-label="Slider controls">
+            <div class="slider-controls-inner">
+              <button class="slider-btn slider-prev" id="slider-prev" aria-label="Previous slide">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Slide indicators">
+                <button class="slider-dot active" role="tab" aria-selected="true" aria-label="Go to slide 1"
+                  data-slide="0"></button>
+                <button class="slider-dot" role="tab" aria-selected="false" aria-label="Go to slide 2"
+                  data-slide="1"></button>
+                <button class="slider-dot" role="tab" aria-selected="false" aria-label="Go to slide 3"
+                  data-slide="2"></button>
+              </div>
+              <button class="slider-btn slider-next" id="slider-next" aria-label="Next slide">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="team" role="contentinfo">
+    <div class="footer-wrapper">
+      <div class="footer-brand-area">
+        <a href="#" class="brand-logo" aria-label="Influenzailla Home">
+          <img src="images/ico_star_01.png" alt="" class="brand-icon-img" />
+          <span class="brand-name">Influenzailla</span>
+        </a>
+        <p class="brand-tagline footer-tagline">bespoke design and<br />marketing services</p>
+      </div>
+      <div class="footer-links-area">
+        <div class="footer-nav-row footer-nav-row-top">
+          <a href="#about" class="footer-nav-link" id="footer-nav-about">ABOUT</a>
+          <a href="#services" class="footer-nav-link" id="footer-nav-services">SERVICES</a>
+          <a href="#cases" class="footer-nav-link" id="footer-nav-cases">CASES</a>
+          <a href="#team" class="footer-nav-link" id="footer-nav-team">TEAM</a>
+          <a href="#" class="footer-nav-link footer-nav-globe" aria-label="Language selector" id="footer-nav-globe">
+            <img src="images/ico_globe.png" alt="" class="nav-globe-icon" />
+          </a>
+        </div>
+        <div class="footer-nav-row footer-nav-row-bottom">
+          <a href="#boost" class="footer-nav-link" id="footer-nav-boost">BOOST PROGRAM</a>
+          <a href="#products" class="footer-nav-link" id="footer-nav-products">PRODUCTS</a>
+          <a href="#book" class="footer-nav-link" id="footer-nav-book">BOOK</a>
+          <a href="#blog" class="footer-nav-link" id="footer-nav-blog">BLOG</a>
+        </div>
+      </div>
+      <div class="footer-mobile-nav">
+        <a href="#" class="footer-mobile-nav-link" id="footer-mobile-menu">MENU</a>
+        <a href="#" class="footer-mobile-nav-link" id="footer-mobile-privacy">PRIVACY POLICY</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>
